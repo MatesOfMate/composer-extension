@@ -5,6 +5,8 @@ description: Find out why a Composer package is installed, or why a version cann
 
 # Composer conflict diagnosis
 
+Use `composer-explain` instead of `composer why` and `composer why-not`: the answer comes back as one parsed entry per relation.
+
 One read-only tool, two questions:
 
 - `composer-explain --package=<vendor/name>` runs `composer why`: what pulls this in.

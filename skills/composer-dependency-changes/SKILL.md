@@ -7,6 +7,8 @@ description: Add, remove, update, or install Composer dependencies through Mate,
 
 Runs Composer through Mate's CLI and returns the parsed result. Every one of these tools writes: they edit `composer.json` or `composer.lock` and touch `vendor/`.
 
+Use them instead of `composer require`, `remove`, `update` and `install`. The result lists which packages moved and between which versions, so you do not have to read Composer's console log.
+
 - `composer-require` (`package`, opt `version`, `dev`, `mode`)
 - `composer-remove` (`package`, opt `dev`, `mode`)
 - `composer-update` (opt `packages`, `preferDist`, `withDependencies`, `mode`): `packages` takes a comma- or space-separated list.

@@ -1,6 +1,11 @@
 CHANGELOG
 =========
 
+0.8.0
+-----
+
+ * Remove `INSTRUCTIONS.md` and the `extra.ai-mate.instructions` key, which symfony/ai-mate no longer reads. The guidance lives in the skills
+
 0.7.3
 -----
 

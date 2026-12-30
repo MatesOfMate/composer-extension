@@ -10,7 +10,7 @@ This package provides Composer dependency management tools for Symfony Mate. It 
 
 - initialize projects with `vendor/bin/mate init`
 - current Mate setups auto-discover extensions after install and update
-- `vendor/bin/mate discover` refreshes discovery and agent instruction artifacts
+- `vendor/bin/mate discover` refreshes discovery and installs the skills
 - use `vendor/bin/mate debug:extensions` and `vendor/bin/mate debug:capabilities` for troubleshooting
 - run tools from the CLI with `vendor/bin/mate tools:call <tool> --<param>=<value>`
 

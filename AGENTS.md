@@ -19,7 +19,7 @@ Maintain a package-specific Mate extension for Composer workflows. Keep docs, ex
 2. wire dependencies in `config/config.php`
 3. update parser, runner, or formatter code as needed
 4. add or update unit tests
-5. update README and `INSTRUCTIONS.md` if behavior changed
+5. update README and the skills if behavior changed
 
 ## Quality Checks
 
